@@ -1,0 +1,284 @@
+/* ==========================================
+   RESET Y ESTILOS GENERALES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    /* Fondo con degradado azul */
+    background: linear-gradient(135deg, #344b90 0%, #1c2541 50%, #001220 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ==========================================
+   MENÚ DE NAVEGACIÓN FIJO Y HORIZONTAL
+   ========================================== */
+.menu-navegacion {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background: rgba(11, 19, 43, 0.85); /* Fondo azul semitransparente */
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.menu-navegacion ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+.logo-item img {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+}
+
+.menu-opciones {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-opciones li a {
+    color: #e0e1dd;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.menu-opciones li a:hover {
+    color: #00cfff;
+}
+
+/* Margen superior para todo el contenido debido al menú fijo */
+.main-content {
+    padding-top: 150px;
+}
+
+/* ==========================================
+   CARRUSEL DE PROYECTOS
+   ========================================== */
+.header-proyectos {
+    text-align: center;
+    padding: 20px 20px 40px 20px;
+}
+
+.header-proyectos h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #ffffff 0%, #00cfff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header-proyectos p {
+    color: #c0c7d6;
+    font-size: 1rem;
+}
+
+.carrusel-container {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto 80px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 60px;
+}
+
+.carrusel-track {
+    width: 100%;
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+/* Ocultar tarjetas por defecto */
+.tarjeta-proyecto {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: rgba(28, 37, 65, 0.7);
+    border: 1px solid rgba(0, 207, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+/* Mostrar la tarjeta activa */
+.tarjeta-proyecto.active {
+    display: grid;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.img-proyecto img {
+    width: 100%;
+    height: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 207, 255, 0.2);
+}
+
+.img-proyecto video {
+    width: 100%;
+    height: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 207, 255, 0.2);
+}
+
+.info-proyecto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-proyecto h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.info-proyecto p {
+    color: #c0c7d6;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.tags-tecnologias {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.tags-tecnologias span {
+    background: rgba(0, 207, 255, 0.15);
+    color: #00cfff;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.acciones-proyecto {
+    display: flex;
+    gap: 12px;
+}
+
+/* 
+ dentro de la tarjeta */
+.btn-principal, .btn-secundario {
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-principal {
+    background: linear-gradient(90deg, #005f9e 0%, #00cfff 100%);
+    color: #ffffff;
+}
+
+.btn-principal:hover {
+    box-shadow: 0 5px 15px rgba(0, 207, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background: #0b132b;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-secundario:hover {
+    border-color: #00cfff;
+    color: #00cfff;
+}
+
+/* Flechas de navegación */
+.btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(11, 19, 43, 0.8);
+    border: 1px solid #00cfff;
+    color: #00cfff;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.btn-carrusel:hover {
+    background: #00cfff;
+    color: #0b132b;
+    box-shadow: 0 0 15px rgba(0, 207, 255, 0.5);
+}
+
+.btn-prev { left: 0; }
+.btn-next { right: 0; }
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+    .tarjeta-proyecto.active {
+        grid-template-columns: 1fr;
+    }
+
+    .carrusel-container {
+        padding: 0 40px;
+    }
+
+    .btn-carrusel {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+}

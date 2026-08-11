@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>EntradasXpress - Proyecto Izan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../CSS/detalles-entradaStyle.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <nav class="menu-navegacion">
+        <ul>
+            <li class="logo-item">
+                <img src="../IMAGEN/Logo_izan3.png" alt="logo izan">
+            </li>
+            <div class="menu-opciones">
+                <li><a href="../HTML/index.html">HOME</a></li>
+                <li><a href="../HTML/biography.html">ABOUT ME</a></li>
+                <li><a href="../HTML/indexProyect.html">PROYECTS</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </div>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        
+        <!-- Botón de Volver -->
+        <div class="contenedor-volver">
+            <a href="indexProyect.html" class="btn-volver"><i class="fa-solid fa-arrow-left"></i> Volver a /Proyectos</a>
+        </div>
+
+        <!-- Hero del Proyecto -->
+        <section class="proyecto-hero">
+            <div class="badge-proyecto">Backend & API REST</div>
+            <h2>✨ EntradasXpress</h2>
+            <p class="eslogan-proyecto">"La fiesta no espera, asegura tu entrada hoy"</p>
+            
+            <div class="meta-proyecto">
+                <div><strong>Rol:</strong> Desarrollador Java / Backend</div>
+                <div><strong>Entorno:</strong> IntelliJ IDEA</div>
+                <div><strong>Colaboración:</strong> Trabajo en Equipo</div>
+            </div>
+
+            <div class="redes-container">
+                <a href="https://github.com/Izcampanon/MDAI_REPOSITORIOP1/tree/main/version1" target="_blank" class="red-card">
+                    <i class="fa-brands fa-github"></i> Ver Código en GitHub
+                </a>
+            </div>
+        </section>
+
+        <!-- Descripción General -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-circle-info"></i> Resumen del Proyecto</h3>
+            <p>
+                EntradasXpress es una plataforma web completa desarrollada en Java y Spring Boot que permite a los usuarios buscar, seleccionar y comprar entradas para eventos y fiestas de forma rápida y segura.
+            </p>
+            <p>
+                El sistema resuelve el flujo completo de venta: filtrado por ubicación, comprobación estricta de aforo y edad, cálculo de saldo en tiempo real, emisión de entradas digitales con consumiciones y la opción de cancelación con reembolso automático.
+            </p>
+        </section>
+
+        <!-- Stack Tecnológico (Badges) -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-code"></i> Tecnologías Utilizadas</h3>
+            <div class="grid-tecnologias">
+                <div class="card-tech">
+                    <i class="fa-brands fa-java"></i>
+                    <h4>Java 21</h4>
+                    <p>Lenguaje base para el desarrollo del backend robusto.</p>
+                </div>
+                <div class="card-tech">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h4>Spring Boot</h4>
+                    <p>Framework principal con Spring Web y Spring Data JPA.</p>
+                </div>
+                <div class="card-tech">
+                    <i class="fa-solid fa-database"></i>
+                    <h4>H2 Database</h4>
+                    <p>Base de datos relacional en memoria para desarrollo activo.</p>
+                </div>
+                <div class="card-tech">
+                    <i class="fa-solid fa-robot"></i>
+                    <h4>Google GenAI</h4>
+                    <p>Integración de IA para recomendaciones inteligentes de eventos según gustos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arquitectura y Base de Datos (DER) -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-diagram-project"></i> Arquitectura de Base de Datos (D-E)</h3>
+            <p>
+                Modelado relacional que mapea la jerarquía de Ubicaciones ➔ Locales ➔ Eventos ➔ Entradas y Compras mediante Spring Data JPA.
+            </p>
+            <div class="contenedor-imagen-der">
+                <!-- Foto del Diagrama Entidad-Relación -->
+                <img src="../IMAGEN/diagramaE-R.jpg" alt="Diagrama Entidad Relacion BD H2" class="img-der">
+                <span class="caption-img">Diagrama Entidad-Relación que define el modelo de datos relacional en H2.</span>
+            </div>
+        </section>
+
+        <!-- Funcionalidades Clave -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-list-check"></i> Funcionalidades Destacadas</h3>
+            <div class="grid-funcionalidades">
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-user-shield"></i> Panel de Administración</h4>
+                    <p>Acceso restringido para la gestión completa (CRUD) de locales, actualización de aforos y control de eventos.</p>
+                </div>
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-wallet"></i> Monedero Virtual</h4>
+                    <p>Gestión de saldo dinámico por usuario. Se descuenta automáticamente en las compras y se reembolsa si el usuario devuelve la entrada.</p>
+                </div>
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-filter"></i> Reglas de Negocio Automáticas</h4>
+                    <p>Control de mayoría de edad, cierre automático de eventos cuando se llena el aforo o pasa la fecha límite.</p>
+                </div>
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-wand-magic-sparkles"></i> Recomendador IA</h4>
+                    <p>Búsqueda inteligente por conceptos clave (ej. "rock", "electrónica") procesada mediante Google GenAI.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

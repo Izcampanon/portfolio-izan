@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Just Eat CUMe - Proyecto Izan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../CSS/detalles-justEatStyle.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Menú Fijo Nivel Superior -->
+    <nav class="menu-navegacion">
+        <ul>
+            <li class="logo-item"><img src="../IMAGEN/Logo_izan3.png" alt="logo izan"></li>
+            <div class="menu-opciones">
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="biography.html">ABOUT ME</a></li>
+                <li><a href="indexProyect.html">PROYECTS</a></li>
+                <li><a href="biography.html#contacto">CONTACT</a></li>
+            </div>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        
+        <!-- Botón Volver -->
+        <div class="contenedor-volver">
+            <a href="indexProyect.html" class="btn-volver"><i class="fa-solid fa-arrow-left"></i> Volver a Proyectos</a>
+        </div>
+
+        <!-- Hero del Proyecto -->
+        <section class="proyecto-hero">
+            <div class="badge-proyecto">Full Stack & API REST</div>
+            <h2>🍔 Just Eat CUMe</h2>
+            <p class="eslogan-proyecto">Plataforma de gestión de pedidos y restaurantes a domicilio</p>
+            
+            <div class="meta-proyecto">
+                <div><strong>Rol:</strong> Desarrollador Full Stack</div>
+                <div><strong>Entorno:</strong> Eclipse / Apache Tomcat 11</div>
+                <div><strong>Asignatura:</strong> Tecnologías Web</div>
+            </div>
+
+            <div class="botones-hero-proyecto">
+                <a href="#" class="btn-principal disabled">
+                    <i class="fa-solid fa-laptop-code"></i> Proyecto Local (Eclipse)
+                </a>
+            </div>
+        </section>
+
+        <!-- Descripción General -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-circle-info"></i> Resumen del Proyecto</h3>
+            <p>
+                Simulación completa de la plataforma **Just Eat** adaptada al entorno del Centro Universitario de Mérida (CUMe). El sistema abarca desde la interfaz de usuario con maquetación web responsive hasta el desarrollo del backend en servidor Apache Tomcat y la exposición de una API REST.
+            </p>
+            <p>
+                Permite el registro seguro de usuarios con contraseñas robustas, gestión CRUD de restaurantes y sus cartas de platos, sistema de pedidos con cálculo instantáneo de cuenta, valoraciones de usuarios y filtrado por estado de disponibilidad o alérgenos (Gluten Free).
+            </p>
+        </section>
+
+        <!-- Stack Tecnológico -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-layer-group"></i> Stack Tecnológico</h3>
+            <div class="grid-tecnologias">
+                <div class="card-tech">
+                    <i class="fa-brands fa-java"></i>
+                    <h4>Servlets & JSP</h4>
+                    <p>Lógica de negocio en servidor y renderizado dinámico en arquitectura MVC.</p>
+                </div>
+                <div class="card-tech">
+                    <i class="fa-solid fa-server"></i>
+                    <h4>Apache Tomcat</h4>
+                    <p>Servidor de aplicaciones web con conector seguro HTTPS (SSL/TLS).</p>
+                </div>
+                <div class="card-tech">
+                    <i class="fa-solid fa-code"></i>
+                    <h4>API REST & JSON</h4>
+                    <p>Exposición de recursos desacoplados consumiendo y produciendo JSON.</p>
+                </div>
+                <div class="card-tech">
+                    <i class="fa-brands fa-js"></i>
+                    <h4>JS & CSS3</h4>
+                    <p>Validación avanzada en cliente, autocompletado y diseño adaptativo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Evolución del Proyecto (Fases) -->
+        <section class="seccion-detalle">
+            <h3><i class="fa-solid fa-list-check"></i> Fases del Desarrollo</h3>
+            <div class="grid-funcionalidades">
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-file-code"></i> Actividad 1: Frontend Web</h4>
+                    <p>Diseño y maquetación responsive estructurada con HTML5, CSS3 y validaciones JavaScript. Implementación de búsqueda por dirección y categorías.</p>
+                </div>
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-gears"></i> Actividad 2: Servlets & JSP</h4>
+                    <p>Conexión a Base de Datos en Eclipse, persistencia de usuarios/pedidos, autenticación segura y filtrado dinámico de restaurantes según pedidos o selecciones "Gluten Free".</p>
+                </div>
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-cloud"></i> Actividad 3: API RESTful</h4>
+                    <p>Arquitectura orientada a recursos expuestos mediante verbos HTTP (GET, POST, PUT, DELETE). Control estricto de códigos de estado HTTP y respuestas JSON.</p>
+                </div>
+                <div class="card-funcionalidad">
+                    <h4><i class="fa-solid fa-lock"></i> Seguridad SSL / HTTPS</h4>
+                    <p>Configuración del servidor Apache Tomcat mediante certificados de clave privada `PKCS12` para cifrado estricto de transportes en la navegación.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

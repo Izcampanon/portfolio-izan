@@ -80,6 +80,7 @@ body {
     padding: 120px 8% 60px 8%;
     min-height: calc(100vh - 20px);
     gap: 50px;
+    margin-bottom: 100px;
 }
 
 /* --- Zona Izquierda --- */

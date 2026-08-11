@@ -1,0 +1,330 @@
+/* ==========================================
+   RESET Y ESTILOS GENERALES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    /* Fondo con degradado azul */
+    background: linear-gradient(135deg, #344b90 0%, #1c2541 50%, #001220 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ==========================================
+   MENÚ DE NAVEGACIÓN FIJO Y HORIZONTAL
+   ========================================== */
+.menu-navegacion {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background: rgba(11, 19, 43, 0.85); /* Fondo azul semitransparente */
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.menu-navegacion ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+.logo-item img {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+}
+
+.menu-opciones {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-opciones li a {
+    color: #e0e1dd;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.menu-opciones li a:hover {
+    color: #00cfff;
+}
+
+/* Margen superior para todo el contenido debido al menú fijo */
+.main-content {
+    padding-top: 100px;
+}
+
+/* ==========================================
+   SECCIÓN PERFIL / SOBRE MÍ
+   ========================================== */
+.header-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px 20px 20px;
+}
+
+/* Mismo estilo de título con degradado azul/blanco */
+.header-perfil h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff 0%, #00cfff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Foto circular limpia (Sin borde azul) */
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: none; /* Borde eliminado */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra elegante */
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.04);
+}
+
+.subtitulo-destacado {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #00cfff;
+    margin-bottom: 6px;
+}
+
+.subtitulo-detalle {
+    font-size: 0.95rem;
+    color: #c0c7d6;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   TARJETAS EN 3 COLUMNAS (ESCALONADAS)
+   ========================================== */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 50px auto 120px auto;
+    padding: 0 20px;
+    align-items: start;
+}
+
+.tarjeta {
+    background: rgba(28, 37, 65, 0.6);
+    border: 1px solid rgba(0, 207, 255, 0.15);
+    border-radius: 16px;
+    padding: 30px 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: border-color 0.3s ease;
+}
+
+.tarjeta:hover {
+    border-color: rgba(0, 207, 255, 0.5);
+}
+
+.tarjeta h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #00cfff;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.tarjeta p {
+    font-size: 0.95rem;
+    color: #c0c7d6;
+    line-height: 1.6;
+}
+
+/* Columna central descolgada verticalmente */
+.tarjeta.zona-2 {
+    transform: translateY(45px);
+}
+
+/* ==========================================
+   SECCIÓN DE LENGUAJES (CON OLA)
+   ========================================== */
+.seccion-lenguajes {
+    position: relative;
+    width: 100%;
+    margin-top: 60px;
+}
+
+.wave-top {
+    position: absolute;
+    top: -55px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.wave-top svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 60px;
+}
+
+.contenido-lenguajes {
+    background-color: #005f9e; /* Azul brillante más claro */
+    padding: 30px 20px 60px 20px;
+    text-align: center;
+}
+
+.lenguajes ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.lenguajes li {
+    background: #0b132b;
+    border: 1px solid rgba(0, 207, 255, 0.3);
+    border-radius: 30px;
+    padding: 10px 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.lenguajes li:hover {
+    transform: translateY(-5px);
+    border-color: #00cfff;
+}
+
+.lenguajes li p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   RESPONSIVE (Móviles)
+   ========================================== */
+@media (max-width: 850px) {
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 80px;
+    }
+
+    .tarjeta.zona-2 {
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================
+   BOTÓN DESCARGAR CV
+   ========================================== */
+.btn-cv {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: #0b132b;
+    color: #00cfff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    gap: 12px;
+}
+
+.btn-cv:hover {
+    background-color: #ffffff;
+    color: #0b132b;
+}
+
+/* ==========================================
+   SECCIÓN DE CONTACTO Y REDES
+   ========================================== */
+.seccion-contacto {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+}
+
+.seccion-contacto h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.redes-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.red-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(28, 37, 65, 0.6);
+    border: 1px solid rgba(0, 207, 255, 0.2);
+    padding: 14px 28px;
+    border-radius: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.red-card i {
+    font-size: 1.4rem;
+    color: #00cfff;
+}
+
+.red-card:hover {
+    transform: translateY(-5px);
+    border-color: #00cfff;
+    background: rgba(28, 37, 65, 0.9);
+}

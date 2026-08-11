@@ -1,63 +1,119 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <title>Portfolio izan</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="indexStyle.css">
+    <meta charset="utf-8">
+    <title>Portfolio Izan - Sobre mí</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/biographyStyle.css">
+    <!-- Fuentes estándar de tu index -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-  
-    <div>
-        <h3>Izan Campanón López</h3>
-        <img src="/IMAGEN/imagen_izan.jpeg" alt="img izan">
 
-        <p>Ingeniero informatico.</p>
-        <p>Graduado en ingeneiria informatica en tecnoligas de la información.</p>
-    </div>
-
-    <div>
-        <div class="zona-1">
-            <h4>¿Quien soy?</h4>
-            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ligula sociis, fusce velit torquent 
-                nisi sagittis posuere curae hac proin himenaeos, lobortis per eget magnis 
-                duis ultrices porttitor sem.
-            <p>
-        </div>
-
-        <div class="zona-2">
-            <h4>¿Que he hecho hasta hoy?</h4>
-            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ligula sociis, fusce velit torquent 
-                nisi sagittis posuere curae hac proin himenaeos, lobortis per eget magnis 
-                duis ultrices porttitor sem.
-            <p>
-        </div>
-
-        <div class="zona-2">
-            <h4>¿Que quiero hacer?</h4>
-            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ligula sociis, fusce velit torquent 
-                nisi sagittis posuere curae hac proin himenaeos, lobortis per eget magnis 
-                duis ultrices porttitor sem.
-            <p>
-        </div>
-    
-    </div>
-
-    <div class="lenguajes">
+    <nav class="menu-navegacion">
         <ul>
-            <li><p>HTML</p></li>
-            <li><p>CSS</p></li>
-            <li><p>JavaScrip</p></li>
-            <li><p>Java</p></li>
-            <li><p>C++</p></li>
-            <li><p>R</p></li>
+            <li class="logo-item">
+                <img src="../IMAGEN/Logo_izan3.png" alt="logo izan">
+            </li>
+            <div class="menu-opciones">
+                <li><a href="../HTML/index.html">HOME</a></li>
+                <li><a href="../HTML/biography.html">ABOUT ME</a></li>
+                <li><a href="../HTML/indexProyect.html">PROYECTS</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </div>
         </ul>
-    </div>
+    </nav>
+
+    <!-- Contenido Principal con separación para no solapar el menú -->
+    <main class="main-content">
+        
+        <!-- Encabezado con foto centrada (sin borde azul) -->
+        <div class="header-perfil">
+            <h3>Izan Campanón López</h3>
+            <img src="../IMAGEN/imagen_izan.jpeg" alt="img izan" class="foto-perfil">
+            <p class="subtitulo-destacado">Ingeniero Informático</p>
+            <p class="subtitulo-detalle">Graduado en Ingeniería Informática en Tecnologías de la Información</p>
+
+            <!-- BOTÓN DE DESCARGA DE CV -->
+            <a href="../ARCHIVE/Currículum_ IzanCampanon.pdf" download="Currículum_IzanCampanon.pdf" class="btn-cv">
+                <i class="fa-solid fa-file-arrow-down"></i> Descargar CV
+            </a>
+
+        </div>
+
+        <!-- 3 Bloques en columnas (el del centro escalonado hacia abajo) -->
+        <div class="contenedor-tarjetas">
+            <div class="tarjeta zona-1">
+                <h4>¿Quién soy?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ligula sociis, fusce velit torquent 
+                   nisi sagittis posuere curae hac proin himenaeos, lobortis per eget magnis 
+                   duis ultrices porttitor sem.</p>
+            </div>
+
+            <div class="tarjeta zona-2">
+                <h4>¿Qué he hecho hasta hoy?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ligula sociis, fusce velit torquent 
+                   nisi sagittis posuere curae hac proin himenaeos, lobortis per eget magnis 
+                   duis ultrices porttitor sem.</p>
+            </div>
+
+            <div class="tarjeta zona-3">
+                <h4>¿Qué quiero hacer?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ligula sociis, fusce velit torquent 
+                   nisi sagittis posuere curae hac proin himenaeos, lobortis per eget magnis 
+                   duis ultrices porttitor sem.</p>
+            </div>
+        </div>
 
 
+        <!-- SECCIÓN DE CONTACTO / REDES SOCIALES -->
+        <section id="contacto" class="seccion-contacto">
+            <h3>Contacto y Redes</h3>
+            <div class="redes-container">
+                <a href="https://linkedin.com" target="_blank" class="red-card">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/izcampanon" target="_blank" class="red-card">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="mailto:izcampanon@alumnos.unex.es" class="red-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+            </div>
+            <p>+34 692 98 77 59</p>
+        </section>
 
+        <!-- Sección de lenguajes con fondo azul más claro y ola en la parte superior -->
+        <div class="seccion-lenguajes">
+            <div class="wave-top">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M0,0 C150,90 350,-40 500,45 C650,130 900,10 1200,50 L1200,120 L0,120 Z" fill="#005f9e"></path>
+                </svg>
+            </div>
+
+            <div class="contenido-lenguajes">
+                <div class="lenguajes">
+                    <ul>
+                        <li><p>HTML</p></li>
+                        <li><p>CSS</p></li>
+                        <li><p>JavaScript</p></li>
+                        <li><p>Java</p></li>
+                        <li><p>C++</p></li>
+                        <li><p>R</p></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </main>
 
 </body>
 </html>
-

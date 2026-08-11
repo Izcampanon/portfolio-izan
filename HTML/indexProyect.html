@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Proyectos - Izan Campanón</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../CSS/indexProyectStyle.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="menu-navegacion">
+        <ul>
+            <li class="logo-item">
+                <img src="../IMAGEN/Logo_izan3.png" alt="logo izan">
+            </li>
+            <div class="menu-opciones">
+                <li><a href="../HTML/index.html">HOME</a></li>
+                <li><a href="../HTML/biography.html">ABOUT ME</a></li>
+                <li><a href="../HTML/indexProyect.html">PROYECTS</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </div>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        
+        <div class="header-proyectos">
+            <h3>/Proyectos</h3>
+            <p>Explora algunas de las aplicaciones y análisis que he desarrollado</p>
+        </div>
+
+        <!-- GALERIA DE PROYECTOS -->
+        <div class="carrusel-container">
+            
+            <button class="btn-carrusel btn-prev" onclick="moverProyecto(-1)">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="carrusel-track">
+
+                <!-- PROYECTO 1: Venta de entradas -->
+                <div class="tarjeta-proyecto active">
+                    <div class="img-proyecto">
+                        <video autoplay muted loop>
+                            <source src="../IMAGEN/Grabación 2026-08-11 160932.mp4" type="video/mp4">
+                            Tu navegador no soporta la etiqueta de video.
+                        </video>
+                    </div>
+                    <div class="info-proyecto">
+                        <h4>Venta de Entradas</h4>
+                        <p>Plataforma web para la reserva y compra de tickets en línea, con control de aforo e interfaz dinámica.</p>
+                        <div class="tags-tecnologias">
+                            <span>Java</span>
+                            <span>HTML/CSS</span>
+                            <span>Spring Boot</span>
+                            <span>H2-SQL</span>
+                        </div>
+                        <div class="acciones-proyecto">
+                            <a href="https://github.com/Izcampanon/MDAI_REPOSITORIOP1/tree/main/version1" target="_blank" class="btn-secundario">
+                                <i class="fa-brands fa-github"></i> Ver GitHub
+                            </a>
+                            <a href="detalle-entrada.html" class="btn-principal">Más detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROYECTO 2: Just Eat (Simulación Web) -->
+                <div class="tarjeta-proyecto">
+                    <div class="img-proyecto">
+                        <video autoplay muted loop>
+                            <source src="../IMAGEN/Grabación 2026-08-11 165707.mp4" type="video/mp4">
+                            Tu navegador no soporta la etiqueta de video.
+                        </video>
+                    </div>
+                    <div class="info-proyecto">
+                        <h4>Plataforma tipo Just Eat</h4>
+                        <p>Aplicación de pedidos de comida a domicilio integrada con base de datos relacional y gestión de pedidos.</p>
+                        <div class="tags-tecnologias">
+                            <span>Java / Eclipse</span>
+                            <span>MySQL</span>
+                            <span>Servlets / JSP</span>
+                        </div>
+                        <div class="acciones-proyecto">
+                            <a href="detalle-justEat.html" class="btn-principal">
+                                <i class="fa-solid fa-circle-info"></i> Ver Demo y Detalles
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROYECTO 3: Análisis de Baloncesto -->
+                <div class="tarjeta-proyecto">
+                    <div class="img-proyecto">
+                        <img src="../IMAGEN/Captura de pantalla 2026-08-11 170145.png" alt="Análisis Baloncesto R">
+                    </div>
+                    <div class="info-proyecto">
+                        <h4>Análisis de Datos: Baloncesto</h4>
+                        <p>Estudio estadístico y visualización de rendimiento de partidos utilizando procesamiento de datos avanzado en R.</p>
+                        <div class="tags-tecnologias">
+                            <span>R</span>
+                            <span>RStudio</span>
+                            <span>Data Analytics</span>
+                        </div>
+                        <div class="acciones-proyecto">
+                            <a href="https://linkedin.com/in/tu-perfil/detail/recent-activity/" target="_blank" class="btn-secundario">
+                                <i class="fa-brands fa-linkedin"></i> Ver en LinkedIn
+                            </a>
+                            <a href="detalle-baloncesto.html" class="btn-principal">Leer Informe</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="btn-carrusel btn-next" onclick="moverProyecto(1)">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- SCRIPT PARA EL FUNCIONAMIENTO DEL CARRUSEL -->
+    <script>
+        let indexProyecto = 0;
+        const proyectos = document.querySelectorAll('.tarjeta-proyecto');
+
+        function mostrarProyecto(index) {
+            proyectos.forEach((p, i) => {
+                p.classList.remove('active');
+                if (i === index) {
+                    p.classList.add('active');
+                }
+            });
+        }
+
+        function moverProyecto(direccion) {
+            indexProyecto += direccion;
+            if (indexProyecto < 0) {
+                indexProyecto = proyectos.length - 1;
+            } else if (indexProyecto >= proyectos.length) {
+                indexProyecto = 0;
+            }
+            mostrarProyecto(indexProyecto);
+        }
+    </script>
+
+</body>
+</html>
